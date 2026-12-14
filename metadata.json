@@ -1,0 +1,6 @@
+{
+  "name": "Market Barkod & İçerik Asistanı",
+  "description": "Barkod okutarak ürün içeriklerinin anlamlarını öğrenin ve yapay zeka asistanına ürünle ilgili her türlü soruyu sorun.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
