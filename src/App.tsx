@@ -979,7 +979,9 @@ export default function App() {
                     <div className="text-[11px] text-slate-500 flex flex-wrap items-center gap-1.5 mt-0.5">
                       <span>{item.category}</span>
                       <span aria-hidden="true">·</span>
-                      <span className="font-mono tabular-nums">{item.barcode}</span>
+                      <span className="font-mono tabular-nums">
+                        {item.barcode || "Barkod doğrulanmadı"}
+                      </span>
                       <span
                         className={`inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[10px] font-semibold border ${meta.bgClass} ${meta.borderClass} ${meta.textClass}`}
                       >

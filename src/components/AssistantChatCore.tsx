@@ -156,7 +156,14 @@ export function AssistantChatCore({
                 p.precautions.length > 0 ? `Notlar: ${p.precautions.join(" ")}` : "",
                 p.packVariants && p.packVariants.length > 0
                   ? `Ambalaj & Barkodlar: ${p.packVariants
-                      .map((v) => `${v.volume} (${v.barcodes.join(" / ")})`)
+                      .map(
+                        (v) =>
+                          `${v.volume} (${
+                            v.barcodes.length > 0
+                              ? v.barcodes.join(" / ")
+                              : "Bu listede barkodu bulunmuyor / Doğrulanmadı"
+                          })`
+                      )
                       .join(", ")}`
                   : "",
                 p.verificationBreakdown

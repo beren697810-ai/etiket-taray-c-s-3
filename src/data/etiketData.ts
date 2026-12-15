@@ -930,7 +930,7 @@ export const E_CODE_DICTIONARY: Record<string, ECodeInfo> = {
 export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   {
     id: "coca-cola-orijinal",
-    barcode: "8690526011112",
+    barcode: "5449000000996",
     name: "Coca-Cola – Orijinal Tat",
     brand: "Coca-Cola",
     category: "Gazlı İçecekler",
@@ -963,14 +963,18 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Çocuklar içebilir mi?",
     ],
     packVariants: [
-      { volume: "200 mL Cam", barcodes: ["8690546000018"] },
-      { volume: "250 mL Cam/Kutu", barcodes: ["5449000000996", "8690546000025"] },
-      { volume: "330 mL Kutu", barcodes: ["5449000000439", "8690546000032"] },
-      { volume: "450 mL PET", barcodes: ["8690546000452"] },
-      { volume: "1 L PET/Cam", barcodes: ["5449000054227", "8690546000100"] },
-      { volume: "1,5 L PET", barcodes: ["5449000000286", "8690546000155"] },
-      { volume: "2 L PET", barcodes: ["5449000004840"] },
-      { volume: "2,5 L PET", barcodes: ["5449000028921", "8690546000254"] },
+      { volume: "200 mL Cam Şişe", barcodes: ["54490000"] },
+      { volume: "250 mL", barcodes: ["5449000008046"] },
+      { volume: "250 mL Cam Şişe", barcodes: ["54492509"] },
+      { volume: "330 mL", barcodes: ["5449000000996"] },
+      { volume: "450 mL", barcodes: ["90370076"] },
+      { volume: "1 L", barcodes: ["5449000054227"] },
+      { volume: "1,25 L", barcodes: ["5449000009746"] },
+      { volume: "1,5 L", barcodes: ["5449000000439"] },
+      { volume: "1,75 L", barcodes: ["5449000263438"] },
+      { volume: "2 L", barcodes: ["5449000000286"] },
+      { volume: "2,5 L", barcodes: ["5449000016645"] },
+      { volume: "3 L", barcodes: ["5449000313843"] },
     ],
     additionalECodes: ["E290"],
     additionalNotes: [
@@ -980,7 +984,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "coca-cola-zero",
-    barcode: "8690526011129",
+    barcode: "5449000131805",
     name: "Coca-Cola – Zero Sugar",
     brand: "Coca-Cola",
     category: "Gazlı İçecekler",
@@ -1014,6 +1018,19 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Aspartam var mı, E955 ve E950 güvenli mi?",
       "E211 koruyucusu ne işe yarar?",
     ],
+    packVariants: [
+      { volume: "200 mL Cam Şişe", barcodes: ["5449000158895"] },
+      { volume: "250 mL", barcodes: ["5449000020987"] },
+      { volume: "250 mL Cam Şişe", barcodes: ["90338120"] },
+      { volume: "330 mL", barcodes: ["5449000131805"] },
+      { volume: "450 mL", barcodes: ["90375323"] },
+      { volume: "1 L", barcodes: ["5449000133328"] },
+      { volume: "1,25 L", barcodes: ["5449000133724"] },
+      { volume: "1,5 L", barcodes: ["5449000133335"] },
+      { volume: "1,75 L", barcodes: ["5449000080806"] },
+      { volume: "2 L", barcodes: ["5449000131843"] },
+      { volume: "2,5 L", barcodes: ["5449000141682"] },
+    ],
     additionalECodes: ["E290", "E951"],
     additionalNotes: [
       "Parti / reçete notu: Bazı serilerde tatlandırıcı olarak E955 + E950, bazı ambalaj veya pazar serilerinde ise E950 (asesülfam K) ve E951 (aspartam) kombinasyonu yer alabilir. E951 içeren partilerde fenilalanin uyarısı (PKU) bulunduğundan satın alınan fiziksel ambalaj kontrol edilmelidir.",
@@ -1022,7 +1039,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "fanta-portakal",
-    barcode: "8690526012010",
+    barcode: "5449000003102",
     name: "Fanta – Portakal",
     brand: "Fanta",
     category: "Gazlı İçecekler",
@@ -1058,6 +1075,14 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "E202 koruyucusu ile E200 arasında fark var mı?",
       "Gerçek portakal suyu oranı ne kadar?",
     ],
+    packVariants: [
+      { volume: "250 mL", barcodes: ["5449000000712"] },
+      { volume: "330 mL", barcodes: ["5449000003102"] },
+      { volume: "500 mL", barcodes: ["40822938"] },
+      { volume: "1 L", barcodes: ["5449000003034"] },
+      { volume: "1,5 L", barcodes: ["5449000052926"] },
+      { volume: "2,5 L", barcodes: ["5449000016669"] },
+    ],
     additionalECodes: ["E290", "E160e", "E414", "E445"],
     additionalNotes: [
       "Parti / formülasyon notu: Gazlılık için E290; bazı üretim partilerinde ise renk ve narenciye aroma stabilitesi için E160e (beta-apo-8'-karotenal), E414 (arap zamkı) ve E445 (ağaç reçinesinin gliserol esterleri) yer alabilir.",
@@ -1066,7 +1091,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "sprite-limon",
-    barcode: "8690526013017",
+    barcode: "5449000015105",
     name: "Sprite – Limon Aromalı Gazoz",
     brand: "Sprite",
     category: "Gazlı İçecekler",
@@ -1097,6 +1122,11 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Şekeri neden diğer gazozlardan daha düşük?",
       "E951 ve E950 güvenli mi?",
     ],
+    packVariants: [
+      { volume: "Sprite (250 mL)", barcodes: ["5449000000729"] },
+      { volume: "Sprite Limon (1 L)", barcodes: ["5449000015105"] },
+      { volume: "Sprite Şekersiz (1 L)", barcodes: ["5449000102805"] },
+    ],
     additionalECodes: ["E290", "E955", "E960"],
     additionalNotes: [
       "Parti / formülasyon notu: Gazlılık için E290 içerir; güncel reçete veya ambalaj partisine göre E950/E951 yanında veya yerine sukraloz (E955) ya da steviol glikozitler (E960) kullanılabilmektedir.",
@@ -1105,7 +1135,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "schweppes-mandalina",
-    barcode: "8690526014014",
+    barcode: "5449000089380",
     name: "Schweppes – Mandalina",
     brand: "Schweppes",
     category: "Gazlı İçecekler",
@@ -1140,6 +1170,11 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "İçindeki tatlandırıcılar hangileri?",
       "Diğer gazlı içeceklerden farkı ne?",
     ],
+    packVariants: [
+      { volume: "200 mL", barcodes: ["5449000205230"] },
+      { volume: "6 x 250 mL", barcodes: ["5449000131171"] },
+      { volume: "1 L", barcodes: ["5449000089380"] },
+    ],
     additionalECodes: ["E290", "E1450"],
     additionalNotes: [
       "Parti / formülasyon notu: Gazlılık için E290 ve narenciye aroma yağlarını homojen tutmak amacıyla modifiye nişasta E1450 eklenebilmektedir.",
@@ -1148,7 +1183,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "fuse-tea-seftali",
-    barcode: "8690526015011",
+    barcode: "",
     name: "Fuse Tea – Şeftali",
     brand: "Fuse Tea",
     category: "Soğuk Çaylar",
@@ -1187,7 +1222,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "fuse-tea-limon",
-    barcode: "8690526015028",
+    barcode: "5449000189318",
     name: "Fuse Tea – Limon",
     brand: "Fuse Tea",
     category: "Soğuk Çaylar",
@@ -1219,13 +1254,19 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Fuse Tea Limon'da tatlandırıcı var mı?",
       "Olası E-kodları ne işe yarar?",
     ],
+    packVariants: [
+      { volume: "200 mL", barcodes: ["5449000003867"] },
+      { volume: "330 mL", barcodes: ["5449000045720"] },
+      { volume: "1 L", barcodes: ["5449000189318"] },
+      { volume: "1,5 L", barcodes: ["5449000193223"] },
+    ],
     additionalNotes: [
       "Doğrulama kuralı: Seri ve şişe boyutuna göre tatlandırıcı, E-kodu ve besin değerleri değişebildiğinden fiziksel ambalaj etiketi kontrol edilmelidir.",
     ],
   },
   {
     id: "cappy-pulpy-portakal",
-    barcode: "8690526016018",
+    barcode: "5449000147417",
     name: "Cappy – Pulpy Portakal",
     brand: "Cappy",
     category: "Meyve Suları & Meyveli",
@@ -1259,6 +1300,10 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "E445 ve E414 neden konmuş?",
       "Şeker oranı ne kadar yüksek?",
     ],
+    packVariants: [
+      { volume: "330 mL", barcodes: ["5449000147042"] },
+      { volume: "1 L", barcodes: ["5449000147417"] },
+    ],
     additionalECodes: ["E440", "E415"],
     additionalNotes: [
       "Parti / formülasyon notu: Posalı (pulp) dokuyu korumak için bazı üretim serilerinde pektin (E440) veya ksantan gam (E415) kıvam düzenleyicileri bulunabilir.",
@@ -1267,7 +1312,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "cappy-seftali-nektari",
-    barcode: "8690526016025",
+    barcode: "5449000021595",
     name: "Cappy – Şeftali Nektarı",
     brand: "Cappy",
     category: "Meyve Suları & Meyveli",
@@ -1296,6 +1341,10 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Katkı maddesi az ama şekeri neden 12,6 g?",
       "E330 sitrik asit ne işe yarar?",
     ],
+    packVariants: [
+      { volume: "200 mL", barcodes: ["90495489"] },
+      { volume: "1 L", barcodes: ["5449000021595"] },
+    ],
     additionalECodes: ["E300"],
     additionalNotes: [
       "Parti / formülasyon notu: Bazı ambalaj serilerinde renk ve tazelik koruması için antioksidan olarak askorbik asit / C vitamini (E300) yer alabilir.",
@@ -1304,7 +1353,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "dimes-seftali-nektari",
-    barcode: "8690552001012",
+    barcode: "8690558010020",
     name: "Dimes – Şeftali Nektarı",
     brand: "Dimes",
     category: "Meyve Suları & Meyveli",
@@ -1335,13 +1384,19 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Olası E330 ve E300 maddeleri ne anlama geliyor?",
       "Meyve nektarı ne kadar şeker içerir?",
     ],
+    packVariants: [
+      { volume: "1 L", barcodes: ["8690558010020"] },
+      { volume: "Cam (200 mL)", barcodes: ["8690558032015"] },
+      { volume: "Cam (250 mL)", barcodes: ["8690558013120"] },
+      { volume: "Cam (1 L)", barcodes: ["8690558005026"] },
+    ],
     additionalNotes: [
       "Doğrulama kuralı: Farklı hacim ve üretim partilerinde antioksidan (E300) veya ilave bileşenler değişebildiği için kesin veriler fiziksel kutu etiketi üzerinden kontrol edilmelidir.",
     ],
   },
   {
     id: "cappy-visneli",
-    barcode: "8690526016032",
+    barcode: "5449000248541",
     name: "Cappy – Vişneli İçecek",
     brand: "Cappy",
     category: "Meyve Suları & Meyveli",
@@ -1370,6 +1425,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Meyve oranı %13 ne anlama geliyor?",
       "Vişne suyu ile vişneli içecek farkı nedir?",
     ],
+    packVariants: [
+      { volume: "1 L", barcodes: ["5449000248541"] },
+    ],
     additionalECodes: ["E300", "E163"],
     additionalNotes: [
       "Parti / formülasyon notu: Bazı serilerde antioksidan askorbik asit (E300) veya doğal vişne/üzüm kabuğu kökenli antosiyanin renklendiricisi (E163) bulunabilir.",
@@ -1378,7 +1436,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "icim-meyveli-kefir",
-    barcode: "8690624002015",
+    barcode: "8690504429241",
     name: "İçim – Meyveli Kefir (Çilekli)",
     brand: "İçim",
     category: "Süt & Süt Bazlı",
@@ -1409,6 +1467,10 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Sade kefirle arasındaki temel farklar neler?",
       "Şeker oranı yüksek mi?",
     ],
+    packVariants: [
+      { volume: "250 mL", barcodes: ["8690504429241"] },
+      { volume: "1 L", barcodes: ["8692971429519"] },
+    ],
     additionalECodes: ["E440", "E1422", "E1442", "E330", "E202"],
     additionalNotes: [
       "Parti / çeşit notu: Meyveli kefir çeşitlerinde meyve preparatının kıvamı, asitliği ve korunması için partiye bağlı olarak pektin (E440), modifiye nişastalar (E1422, E1442), sitrik asit (E330) ve potasyum sorbat (E202) bulunabilir.",
@@ -1417,7 +1479,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "sutas-ayran",
-    barcode: "8690565003018",
+    barcode: "8690767160042",
     name: "Sütaş – Ayran",
     brand: "Sütaş",
     category: "Süt & Süt Bazlı",
@@ -1445,13 +1507,18 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Tuz ve laktoz açısından kimler dikkat etmeli?",
       "Günlük kalsiyum ve protein katkısı nasıl?",
     ],
+    packVariants: [
+      { volume: "Genç Şişe (250 mL)", barcodes: ["8681324000796"] },
+      { volume: "300 mL", barcodes: ["8690767160042"] },
+      { volume: "Cam Şişe (1 L)", barcodes: ["8681324005807"] },
+    ],
     additionalNotes: [
       "Doğrulama kuralı: Ambalaj hacimleri, EAN-13 barkodları ve tuz/sodyum değerleri üretim serisine göre kontrol edilmelidir; süt alerjeni içerir.",
     ],
   },
   {
     id: "icim-sade-kefir",
-    barcode: "8690624002022",
+    barcode: "8692971429564",
     name: "İçim – Sade Kefir",
     brand: "İçim",
     category: "Süt & Süt Bazlı",
@@ -1480,13 +1547,17 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Meyveli kefire göre neden daha sade?",
       "Laktoz intoleransı olanlar içebilir mi?",
     ],
+    packVariants: [
+      { volume: "250 mL", barcodes: ["8692971429564"] },
+      { volume: "1 L", barcodes: ["8690504429210"] },
+    ],
     additionalNotes: [
       "Doğrulama kuralı: Sade kefir katkısız ve ilave şekersizdir; ambalaj hacmi, barkod ve besin değerleri için fiziksel şişe etiketi esas alınmalıdır.",
     ],
   },
   {
     id: "pinar-uht-sut",
-    barcode: "8690562004011",
+    barcode: "8690565100530",
     name: "Pınar – UHT Süt",
     brand: "Pınar",
     category: "Süt & Süt Bazlı",
@@ -1511,13 +1582,16 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "UHT işlemi sütün vitaminlerini yok eder mi?",
       "Kutu açıldıktan sonra ne kadar dayanır?",
     ],
+    packVariants: [
+      { volume: "Pınar Tam Yağlı Süt (1 L)", barcodes: ["8690565100530"] },
+    ],
     additionalNotes: [
       "Doğrulama kuralı: Yağ oranı (%3 yağlı, yarım yağlı, yağsız vb.), hacim ve EAN-13 barkodu kutu çeşidine göre değiştiğinden fiziksel ambalaj üzerinden doğrulanmalıdır.",
     ],
   },
   {
     id: "nestle-nesquik-sut",
-    barcode: "8690632005019",
+    barcode: "",
     name: "Nestlé – Nesquik Kakaolu Süt",
     brand: "Nestlé",
     category: "Süt & Süt Bazlı",
@@ -1556,7 +1630,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "beypazari-maden-suyu",
-    barcode: "8690767006014",
+    barcode: "8691381000486",
     name: "Beypazarı – Doğal Maden Suyu",
     brand: "Beypazarı",
     category: "Maden Suyu & Aromalı",
@@ -1582,13 +1656,16 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Mineral tablosunda nelere bakmalıyım?",
       "Tansiyon hastaları günde ne kadar içebilir?",
     ],
+    packVariants: [
+      { volume: "200 mL", barcodes: ["8691381000486"] },
+    ],
     additionalNotes: [
       "Doğrulama kuralı: Doğal kaynak mineral değerleri (sodyum, magnezyum, kalsiyum, bikarbonat) ve şişe/paket barkodları fiziksel ambalaj etiketinden doğrulanmalıdır.",
     ],
   },
   {
     id: "kizilay-mandalina-maden-suyu",
-    barcode: "8690773007015",
+    barcode: "8692813005703",
     name: "Kızılay – Mandalina Aromalı Maden Suyu",
     brand: "Kızılay",
     category: "Maden Suyu & Aromalı",
@@ -1621,6 +1698,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "C vitamini ve magnezyum var ama neden 37 kcal?",
       "E160e ve E445 maddeleri ne işe yarıyor?",
     ],
+    packVariants: [
+      { volume: "200 mL", barcodes: ["8692813005703"] },
+    ],
     additionalECodes: ["E290", "E163", "E202", "E211", "E331"],
     additionalNotes: [
       "Parti / çeşit notu: Kızılay aromalı maden sularının farklı meyve çeşitlerine ve serilerine göre gazlılık için karbondioksit (E290), renk için antosiyaninler (E163), koruyucu olarak E202/E211 ve asitlik düzenleyici olarak sodyum sitrat (E331) bulunabilmektedir.",
@@ -1629,7 +1709,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "fresa-limonlu-maden-suyu",
-    barcode: "8690785008012",
+    barcode: "",
     name: "Freşa – Limonlu Maden Suyu",
     brand: "Freşa",
     category: "Maden Suyu & Aromalı",
@@ -1666,7 +1746,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "powerade-ice-blast",
-    barcode: "8690526019019",
+    barcode: "54492653",
     name: "Powerade – Ice Blast",
     brand: "Powerade",
     category: "Gazlı İçecekler",
@@ -1700,13 +1780,16 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "İçindeki mavi renk (E133) nedir?",
       "Elektrolitler (E331, E332) ne işe yarıyor?",
     ],
+    packVariants: [
+      { volume: "500 mL", barcodes: ["54492653"] },
+    ],
     additionalNotes: [
       "Doğrulama kuralı: Ambalaj hacmi, EAN-13 barkodu, elektrolit miktarları ve E kodları üretim partisine göre değişebileceği için fiziksel ambalaj etiketi kontrol edilmelidir.",
     ],
   },
   {
     id: "ulker-cikolatali-gofret",
-    barcode: "8690504011360",
+    barcode: "",
     name: "Ülker – Çikolatalı Gofret",
     brand: "Ülker",
     category: "Çikolata, Gofret & Bisküvi",
@@ -1746,9 +1829,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "E500 ve E503 kabartıcıları güvenli mi?",
     ],
     packVariants: [
-      { volume: "Klasik Tekli – 36 g", barcodes: ["8690504011360"] },
-      { volume: "5'li Paket – 5 x 36 g", barcodes: ["8690504011803"] },
-      { volume: "8'li Paket – 8 x 36 g", barcodes: ["8690504012886"] },
+      { volume: "Klasik Tekli – 36 g", barcodes: [] },
+      { volume: "5'li Paket – 5 x 36 g", barcodes: [] },
+      { volume: "8'li Paket – 8 x 36 g", barcodes: [] },
     ],
     verificationBreakdown: {
       verified:
@@ -1766,7 +1849,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "ulker-albeni",
-    barcode: "8690504010400",
+    barcode: "",
     name: "Ülker – Albeni",
     brand: "Ülker",
     category: "Çikolata, Gofret & Bisküvi",
@@ -1808,9 +1891,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Alerjen açısından kimler dikkat etmeli?",
     ],
     packVariants: [
-      { volume: "Tekli – 40 g", barcodes: ["8690504010400"] },
-      { volume: "Kare / Büyük Boy – 56 g", barcodes: ["8690504010561"] },
-      { volume: "Çoklu Paket – 8 x 40 g", barcodes: ["8690504010806"] },
+      { volume: "Tekli – 40 g", barcodes: [] },
+      { volume: "Kare / Büyük Boy – 56 g", barcodes: [] },
+      { volume: "Çoklu Paket – 8 x 40 g", barcodes: [] },
     ],
     verificationBreakdown: {
       verified:
@@ -1826,7 +1909,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "ulker-halley",
-    barcode: "8690504020300",
+    barcode: "",
     name: "Ülker – Halley",
     brand: "Ülker",
     category: "Çikolata, Gofret & Bisküvi",
@@ -1869,9 +1952,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "E450 ve sığır jelatini ne işe yarar?",
     ],
     packVariants: [
-      { volume: "Klasik Tekli – 30 g", barcodes: ["8690504020300"] },
-      { volume: "8'li Paket – 8 x 30 g", barcodes: ["8690504020805"] },
-      { volume: "Çikolatalı / Hindistan Cevizli / Çilekli vb. varyantlar", barcodes: ["8690504020317"] },
+      { volume: "Klasik Tekli – 30 g", barcodes: [] },
+      { volume: "8'li Paket – 8 x 30 g", barcodes: [] },
+      { volume: "Çikolatalı / Hindistan Cevizli / Çilekli vb. varyantlar", barcodes: [] },
     ],
     verificationBreakdown: {
       verified:
@@ -1887,7 +1970,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "eti-cin-portakalli",
-    barcode: "8690526010376",
+    barcode: "860533003177",
     name: "Eti – Cin Portakallı",
     brand: "Eti",
     category: "Çikolata, Gofret & Bisküvi",
@@ -1926,8 +2009,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "E160a ve E163 doğal renklendirici mi?",
     ],
     packVariants: [
-      { volume: "Tekli – 37 g", barcodes: ["8690526010376"] },
-      { volume: "5'li / 8'li Paket – 5 x 37 g", barcodes: ["8690526010505"] },
+      { volume: "Eti Cin Portakallı (Doğrulanmış Ambalaj)", barcodes: ["860533003177"] },
+      { volume: "Tekli – 37 g", barcodes: [] },
+      { volume: "5'li / 8'li Paket – 5 x 37 g", barcodes: [] },
     ],
     verificationBreakdown: {
       verified:
@@ -1943,7 +2027,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "eti-browni-intense",
-    barcode: "8690526020504",
+    barcode: "8690526076379",
     name: "Eti – Browni Intense",
     brand: "Eti",
     category: "Çikolata, Gofret & Bisküvi",
@@ -1984,8 +2068,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Fındık alerjisi olanlar için hangi çeşitlere dikkat edilmeli?",
     ],
     packVariants: [
-      { volume: "Tekli – 50 g", barcodes: ["8690526020504"] },
-      { volume: "5'li / 10'lu Paket – 5 x 50 g", barcodes: ["8690526020559"] },
+      { volume: "Eti Brownie Intense (Doğrulanmış Ambalaj)", barcodes: ["8690526076379"] },
+      { volume: "Tekli – 50 g", barcodes: [] },
+      { volume: "5'li / 10'lu Paket – 5 x 50 g", barcodes: [] },
     ],
     verificationBreakdown: {
       verified:
@@ -2001,7 +2086,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "ulker-dankek-tam-tahilli",
-    barcode: "8690504030453",
+    barcode: "",
     name: "Ülker – Dankek Tam Tahıllı",
     brand: "Ülker",
     category: "Çikolata, Gofret & Bisküvi",
@@ -2045,8 +2130,8 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "E471 ve E412 ne işe yarıyor?",
     ],
     packVariants: [
-      { volume: "Tekli / Porsiyon – 45 g / 50 g", barcodes: ["8690504030453"] },
-      { volume: "Baton / Büyük Kek – 180 g / 200 g", barcodes: ["8690504031801"] },
+      { volume: "Tekli / Porsiyon – 45 g / 50 g", barcodes: [] },
+      { volume: "Baton / Büyük Kek – 180 g / 200 g", barcodes: [] },
     ],
     verificationBreakdown: {
       verified:
@@ -2063,7 +2148,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "nestle-damak-antep-fistikli",
-    barcode: "8690632000601",
+    barcode: "",
     name: "Nestlé – Damak Antep Fıstıklı",
     brand: "Nestlé",
     category: "Çikolata, Gofret & Bisküvi",
@@ -2099,9 +2184,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "E476 neden bu çeşitte yok ama başka çikolatalarda olabiliyor?",
     ],
     packVariants: [
-      { volume: "Standart Tablet – 60 g", barcodes: ["8690632000601"] },
-      { volume: "Kare / Büyük Tablet – 80 g", barcodes: ["8690632000809"] },
-      { volume: "Mini / Küçük Boy – 31 g", barcodes: ["8690632000311"] },
+      { volume: "Standart Tablet – 60 g", barcodes: [] },
+      { volume: "Kare / Büyük Tablet – 80 g", barcodes: [] },
+      { volume: "Mini / Küçük Boy – 31 g", barcodes: [] },
     ],
     additionalECodes: ["E476"],
     verificationBreakdown: {
@@ -2120,7 +2205,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "haribo-goldbears",
-    barcode: "4001686301207",
+    barcode: "",
     name: "Haribo – Goldbears Jelibon",
     brand: "Haribo",
     category: "Şekerleme & Sakız",
@@ -2157,9 +2242,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Çocuklarda sık tüketimin diş sağlığına etkisi nedir?",
     ],
     packVariants: [
-      { volume: "Standart Paket – 80 g", barcodes: ["4001686301207"] },
-      { volume: "Büyük Paket – 130 g", barcodes: ["4001686301306"] },
-      { volume: "Mini / Küçük Paket – 40 g", barcodes: ["4001686301405"] },
+      { volume: "Standart Paket – 80 g", barcodes: [] },
+      { volume: "Büyük Paket – 130 g", barcodes: [] },
+      { volume: "Mini / Küçük Paket – 40 g", barcodes: [] },
     ],
     additionalECodes: ["E414"],
     verificationBreakdown: {
@@ -2177,7 +2262,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "kent-olips",
-    barcode: "8690504040261",
+    barcode: "",
     name: "Kent – Olips Naneli Şeker",
     brand: "Kent",
     category: "Şekerleme & Sakız",
@@ -2207,8 +2292,8 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Neden ambalaj kontrolü gerekli yazıyor?",
     ],
     packVariants: [
-      { volume: "Klasik Naneli – 26 g", barcodes: ["8690504040261"] },
-      { volume: "Şekersiz / Farklı Aromalı Çeşitler – 26 g", barcodes: ["8690504040278"] },
+      { volume: "Klasik Naneli – 26 g", barcodes: [] },
+      { volume: "Şekersiz / Farklı Aromalı Çeşitler – 26 g", barcodes: [] },
     ],
     additionalECodes: ["E330", "E950", "E955"],
     verificationBreakdown: {
@@ -2225,7 +2310,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "lays-klasik",
-    barcode: "8690604010455",
+    barcode: "",
     name: "Lay’s – Klasik Patates Cipsi",
     brand: "Lay's",
     category: "Cips & Tuzlu Atıştırmalık",
@@ -2258,9 +2343,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Tuz ve yağ oranı açısından nasıl tüketilmeli?",
     ],
     packVariants: [
-      { volume: "Küçük Boy – 45 g / 50 g", barcodes: ["8690604010455"] },
-      { volume: "Orta / Standart Boy – 107 g / 110 g", barcodes: ["8690604010103"] },
-      { volume: "Büyük / Parti Boy – 150 g / 193 g", barcodes: ["8690604010158"] },
+      { volume: "Küçük Boy – 45 g / 50 g", barcodes: [] },
+      { volume: "Orta / Standart Boy – 107 g / 110 g", barcodes: [] },
+      { volume: "Büyük / Parti Boy – 150 g / 193 g", barcodes: [] },
     ],
     additionalECodes: ["E621"],
     verificationBreakdown: {
@@ -2274,7 +2359,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "doritos-nacho",
-    barcode: "8690604020454",
+    barcode: "",
     name: "Doritos – Nacho Peynirli",
     brand: "Doritos",
     category: "Cips & Tuzlu Atıştırmalık",
@@ -2309,9 +2394,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Nacho peynirli çeşitte hangi alerjenler olabilir?",
     ],
     packVariants: [
-      { volume: "Küçük Boy – 45 g / 50 g", barcodes: ["8690604020454"] },
-      { volume: "Orta / Standart Boy – 110 g / 131 g", barcodes: ["8690604020119"] },
-      { volume: "Büyük / Parti Boy – 160 g / 196 g", barcodes: ["8690604020164"] },
+      { volume: "Küçük Boy – 45 g / 50 g", barcodes: [] },
+      { volume: "Orta / Standart Boy – 110 g / 131 g", barcodes: [] },
+      { volume: "Büyük / Parti Boy – 160 g / 196 g", barcodes: [] },
     ],
     additionalECodes: ["E621", "E627", "E631", "E330"],
     verificationBreakdown: {
@@ -2325,7 +2410,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "ruffles-original",
-    barcode: "8690604030507",
+    barcode: "",
     name: "Ruffles – Original",
     brand: "Ruffles",
     category: "Cips & Tuzlu Atıştırmalık",
@@ -2354,9 +2439,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Tuz ve yağ tüketimini nasıl dengeleyebilirim?",
     ],
     packVariants: [
-      { volume: "Küçük Boy – 50 g", barcodes: ["8690604030507"] },
-      { volume: "Orta / Standart Boy – 107 g / 110 g", barcodes: ["8690604030101"] },
-      { volume: "Büyük / Parti Boy – 150 g / 193 g", barcodes: ["8690604030156"] },
+      { volume: "Küçük Boy – 50 g", barcodes: [] },
+      { volume: "Orta / Standart Boy – 107 g / 110 g", barcodes: [] },
+      { volume: "Büyük / Parti Boy – 150 g / 193 g", barcodes: [] },
     ],
     verificationBreakdown: {
       verified: "Patates, bitkisel yağ, tuz (original/sade çeşit).",
@@ -2369,7 +2454,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "eti-cizi",
-    barcode: "8690526030701",
+    barcode: "",
     name: "Eti – Çizi",
     brand: "Eti",
     category: "Cips & Tuzlu Atıştırmalık",
@@ -2401,9 +2486,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Eti Çizi çeşitleri arasında alerjen farkı var mı?",
     ],
     packVariants: [
-      { volume: "Klasik Tekli – 70 g", barcodes: ["8690526030701"] },
-      { volume: "Çoklu / Büyük Paket – 4 x 70 g / 280 g", barcodes: ["8690526030282"] },
-      { volume: "Farklı Aromalı Çeşitler – 70 g", barcodes: ["8690526030718"] },
+      { volume: "Klasik Tekli – 70 g", barcodes: [] },
+      { volume: "Çoklu / Büyük Paket – 4 x 70 g / 280 g", barcodes: [] },
+      { volume: "Farklı Aromalı Çeşitler – 70 g", barcodes: [] },
     ],
     additionalECodes: ["E500", "E503", "E322"],
     verificationBreakdown: {
@@ -2416,7 +2501,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "eti-burcak",
-    barcode: "8690526040137",
+    barcode: "8690526063508",
     name: "Eti – Burçak",
     brand: "Eti",
     category: "Diğer Bisküvi & Atıştırmalık",
@@ -2449,9 +2534,10 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Sade ve çikolatalı çeşitler arasında ne fark var?",
     ],
     packVariants: [
-      { volume: "Klasik Tekli – 131 g", barcodes: ["8690526040137"] },
-      { volume: "3'lü Paket – 3 x 131 g", barcodes: ["8690526040304"] },
-      { volume: "Sütlü Çikolatalı / Yulaflı / Kakaolu çeşitler", barcodes: ["8690526040144"] },
+      { volume: "Eti Burçak (Doğrulanmış Ambalaj)", barcodes: ["8690526063508"] },
+      { volume: "Klasik Tekli – 131 g", barcodes: [] },
+      { volume: "3'lü Paket – 3 x 131 g", barcodes: [] },
+      { volume: "Sütlü Çikolatalı / Yulaflı / Kakaolu çeşitler", barcodes: [] },
     ],
     additionalECodes: ["E500", "E503"],
     verificationBreakdown: {
@@ -2465,7 +2551,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "eti-tutku",
-    barcode: "8690526050105",
+    barcode: "8690526083254",
     name: "Eti – Tutku",
     brand: "Eti",
     category: "Diğer Bisküvi & Atıştırmalık",
@@ -2499,8 +2585,9 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Hangi alerjenler açısından kontrol edilmeli?",
     ],
     packVariants: [
-      { volume: "Kakaolu / Mozaik / Beyaz Çikolatalı – 100 g", barcodes: ["8690526050105"] },
-      { volume: "Çoklu / Büyük Paket – 200 g / 300 g", barcodes: ["8690526050204"] },
+      { volume: "Eti Tutku (Doğrulanmış Ambalaj)", barcodes: ["8690526083254"] },
+      { volume: "Kakaolu / Mozaik / Beyaz Çikolatalı – 100 g", barcodes: [] },
+      { volume: "Çoklu / Büyük Paket – 200 g / 300 g", barcodes: [] },
     ],
     additionalECodes: ["E322", "E500", "E503"],
     verificationBreakdown: {
@@ -2513,7 +2600,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "ulker-biskrem",
-    barcode: "8690504050107",
+    barcode: "",
     name: "Ülker – Biskrem",
     brand: "Ülker",
     category: "Diğer Bisküvi & Atıştırmalık",
@@ -2547,8 +2634,8 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Besin değerleri açısından porsiyon nasıl ayarlanmalı?",
     ],
     packVariants: [
-      { volume: "Kakaolu Krema Dolgulu – 100 g", barcodes: ["8690504050107"] },
-      { volume: "Çoklu / Büyük Paket – 160 g / 200 g", barcodes: ["8690504050169"] },
+      { volume: "Kakaolu Krema Dolgulu – 100 g", barcodes: [] },
+      { volume: "Çoklu / Büyük Paket – 160 g / 200 g", barcodes: [] },
     ],
     additionalECodes: ["E322", "E500", "E471"],
     verificationBreakdown: {
@@ -2561,7 +2648,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "ulker-dankek-cikolatali-visneli",
-    barcode: "8690504060506",
+    barcode: "",
     name: "Ülker – Dankek Çikolatalı Vişneli",
     brand: "Ülker",
     category: "Diğer Bisküvi & Atıştırmalık",
@@ -2601,8 +2688,8 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Tam tahıllı Dankek ile arasındaki fark nedir?",
     ],
     packVariants: [
-      { volume: "Tekli / Porsiyon – 50 g", barcodes: ["8690504060506"] },
-      { volume: "Baton / Büyük Kek – 180 g / 200 g", barcodes: ["8690504061800"] },
+      { volume: "Tekli / Porsiyon – 50 g", barcodes: [] },
+      { volume: "Baton / Büyük Kek – 180 g / 200 g", barcodes: [] },
     ],
     verificationBreakdown: {
       verified:
@@ -2616,7 +2703,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "indomie-jumbo-korili",
-    barcode: "8998866201205",
+    barcode: "",
     name: "Indomie – Jumbo Körili Noodle",
     brand: "Indomie",
     category: "Hazır Yiyecek & Sütlü",
@@ -2656,8 +2743,8 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Tuz yükünü azaltmak için çeşni paketi yarım kullanılabilir mi?",
     ],
     packVariants: [
-      { volume: "Tekli Paket – 85 g / 120 g", barcodes: ["8998866201205"] },
-      { volume: "5'li / 10'lu / 40'lı Koli Paketleri", barcodes: ["8998866201250"] },
+      { volume: "Tekli Paket – 85 g / 120 g", barcodes: [] },
+      { volume: "5'li / 10'lu / 40'lı Koli Paketleri", barcodes: [] },
     ],
     verificationBreakdown: {
       verified:
@@ -2671,7 +2758,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "icim-meyveli-yogurt",
-    barcode: "8690526071252",
+    barcode: "",
     name: "İçim – Meyveli Yoğurt",
     brand: "İçim",
     category: "Hazır Yiyecek & Sütlü",
@@ -2704,7 +2791,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Neden fiziksel ambalaj kontrolü öneriliyor?",
     ],
     packVariants: [
-      { volume: "Çilekli / Orman Meyveli / Şeftalili vb. – 125 g / 150 g", barcodes: ["8690526071252"] },
+      { volume: "Çilekli / Orman Meyveli / Şeftalili vb. – 125 g / 150 g", barcodes: [] },
     ],
     additionalECodes: ["E440", "E330", "E202"],
     verificationBreakdown: {
@@ -2718,7 +2805,7 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
   },
   {
     id: "algida-magnum-classic",
-    barcode: "8690626011005",
+    barcode: "",
     name: "Algida – Magnum Classic",
     brand: "Algida",
     category: "Hazır Yiyecek & Sütlü",
@@ -2755,8 +2842,8 @@ export const BEVERAGE_PRODUCTS: BeverageProduct[] = [
       "Çoklu paketlerle tekli paket arasında porsiyon farkı var mı?",
     ],
     packVariants: [
-      { volume: "Tekli – 86 g / 100 mL", barcodes: ["8690626011005"] },
-      { volume: "Çoklu Paket – 4'lü / 6'lı paket", barcodes: ["8690626011043"] },
+      { volume: "Tekli – 86 g / 100 mL", barcodes: [] },
+      { volume: "Çoklu Paket – 4'lü / 6'lı paket", barcodes: [] },
     ],
     additionalECodes: ["E410", "E412", "E407", "E471"],
     verificationBreakdown: {

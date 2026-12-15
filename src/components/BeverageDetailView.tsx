@@ -56,7 +56,9 @@ export function BeverageDetailView({
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
           <span>
             {product.category} <span aria-hidden="true">·</span>{" "}
-            <span className="font-mono tabular-nums">{product.barcode}</span>
+            <span className="font-mono tabular-nums">
+              {product.barcode || "Bu listede barkodu bulunmuyor / Doğrulanmadı"}
+            </span>
           </span>
 
           {isCheckRequired ? (
@@ -504,10 +506,10 @@ export function BeverageDetailView({
               <Barcode className="w-4 h-4 text-teal-700 shrink-0" />
               <div>
                 <h3 className="text-sm font-semibold text-slate-900">
-                  Ambalaj Seçenekleri &amp; EAN-13 Barkodları
+                  Ambalaj Seçenekleri &amp; Barkodlar
                 </h3>
                 <p className="text-[11px] text-slate-500">
-                  Bu barkodlardan herhangi biri okutulduğunda bu ürün açılır
+                  Doğrulanmış barkodlardan herhangi biri okutulduğunda bu ürün açılır
                 </p>
               </div>
             </div>
@@ -536,14 +538,20 @@ export function BeverageDetailView({
                   {variant.volume}
                 </span>
                 <div className="flex flex-wrap items-center justify-end gap-1">
-                  {variant.barcodes.map((bc) => (
-                    <span
-                      key={bc}
-                      className="px-2 py-0.5 rounded-lg bg-white border border-slate-200 text-[11px] font-mono tabular-nums text-slate-700"
-                    >
-                      {bc}
+                  {variant.barcodes.length > 0 ? (
+                    variant.barcodes.map((bc) => (
+                      <span
+                        key={bc}
+                        className="px-2 py-0.5 rounded-lg bg-white border border-slate-200 text-[11px] font-mono tabular-nums text-slate-700"
+                      >
+                        {bc}
+                      </span>
+                    ))
+                  ) : (
+                    <span className="px-2 py-0.5 rounded-lg bg-slate-100 border border-slate-200/80 text-[11px] text-slate-500">
+                      Bu listede barkodu bulunmuyor / Doğrulanmadı
                     </span>
-                  ))}
+                  )}
                 </div>
               </div>
             ))}

@@ -132,9 +132,18 @@ export function buildLocalAssistantReply(
       );
     } else if (q.includes("ambalaj") || q.includes("kontrol") || q.includes("hacim") || q.includes("barkod")) {
       lines.push(
-        `**Ambalaj, Barkod & Etiket Kontrolü**\n${product.name} için üretim partisi, şişe boyutu ve güncel reçeteye göre EAN-13 barkodları veya E-kodları değişebildiğinden satın alınan ürünün fiziksel etiketi esas alınmalıdır.${
+        `**Ambalaj, Barkod & Etiket Kontrolü**\n${product.name} için üretim partisi, şişe boyutu ve güncel reçeteye göre barkodlar veya E-kodları değişebildiğinden satın alınan ürünün fiziksel etiketi esas alınmalıdır.${
           product.packVariants && product.packVariants.length > 0
-            ? `\n\n• **Kayıtlı Hacimler:** ${product.packVariants.map((v) => `${v.volume} (${v.barcodes.join(" / ")})`).join(", ")}`
+            ? `\n\n• **Kayıtlı Hacimler:** ${product.packVariants
+                .map(
+                  (v) =>
+                    `${v.volume} (${
+                      v.barcodes.length > 0
+                        ? v.barcodes.join(" / ")
+                        : "Bu listede barkodu bulunmuyor / Doğrulanmadı"
+                    })`
+                )
+                .join(", ")}`
             : ""
         }${product.verificationNote ? `\n\n${product.verificationNote}` : ""}`
       );
